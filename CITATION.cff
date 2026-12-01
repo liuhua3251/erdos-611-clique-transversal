@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Erdős Problem 611 in Lean 4: the Bollobás–Erdős clique-transversal threshold"
+type: software
+authors:
+  - name: "liuhua"
+license: Apache-2.0
+repository-code: "https://github.com/liuhua3251/erdos-611-clique-transversal"
+keywords:
+  - Lean 4
+  - Mathlib
+  - Erdős problems
+  - clique transversal
+  - independent domination
+  - formal verification
